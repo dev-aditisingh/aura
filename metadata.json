@@ -1,0 +1,6 @@
+{
+  "name": "Aura Chat",
+  "description": "A high-fidelity real-time group chat simulation. Beautiful Bento Grid UI with Redux-powered LocalStorage data store, typing simulation, message search, and themes.",
+  "requestFramePermissions": [],
+  "majorCapabilities": []
+}
